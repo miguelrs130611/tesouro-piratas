@@ -1,6 +1,6 @@
 # Piratas e seus Tesouros 👑
 
-Controlando o estoque de tesouros de Barba-Ruiva.
+Controlando o estoque de tesouros de Miguel.
 
 ![Resultado final da atividade prática](https://fegemo.github.io/cefet-front-end/images/piratas-e-seus-tesouros.png)
 
