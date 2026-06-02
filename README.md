@@ -4,7 +4,7 @@ Controlando o estoque de tesouros de Miguel.
 
 ![Resultado final da atividade prática](https://fegemo.github.io/cefet-front-end/images/piratas-e-seus-tesouros.png)
 
-## Atividade
+
 
 Crie uma página para ajudar o temido Barba-Ruiva a visualizar o seu estoque de
 tesouros seguindo os passos descritos a seguir.
