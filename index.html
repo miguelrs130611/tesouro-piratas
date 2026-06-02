@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Piratas e Tesouros</title>
+        <link rel="shortcut icon" href="calice.ico" type="image/x-icon">
+        <style>
+            h1 {
+                margin-top: 0;
+                color: gold;
+                text-shadow: 2px 2px black;
+            }
+            body {
+                background-image: url(imgs/fundo-da-ilha-pirata.jpg);
+                background-repeat: no-repeat;
+                background-position: left bottom;
+                background-size: cover;
+                text-align: center;
+                margin: 0% 25% 0% 25%;
+                min-height: 100%;
+            }
+            html {
+                min-height: 100%;
+            }
+            table {
+                margin-left: auto;
+                margin-right: auto;
+                border-collapse: collapse;
+            }
+            caption, p {
+                background-color: rgba(255, 255, 255, .7);
+            }
+            caption {
+                font-size:85%;
+            }
+            td, th {
+                padding: 3px 10px;
+
+            }
+            thead {
+                background-color: lightgreen;
+            }
+            tfoot {
+                background-color: lightsteelblue;
+            }
+            tbody {
+                background-color: white;
+            }
+            thead, tfoot {
+                border: 1px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>
+            Gerenciador de Tesouros
+        </h1>
+        <table>
+            <caption>Estes são os tesouros acumulados do Barba-Ruiva em suas aventuras</caption>
+            <thead>
+                <tr>
+                    <th>Tesouro</th>
+                    <th>Nome</th>
+                    <th>Valor unitário</th>
+                    <th>Quantidade</th>
+                    <th>Valor total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="imgs/moedas.png" alt="Moedas"></td>
+                    <td>Moedas de Ouro</td>
+                    <td>10</td>
+                    <td>835</td>
+                    <td>8.350</td>
+                </tr>
+                <tr>
+                    <td><img src="imgs/coroa.png" alt="Coroa"></td>
+                    <td>Coroas</td>
+                    <td>210</td>
+                    <td>4</td>
+                    <td>840</td>
+                </tr>
+                <tr>
+                    <td><img src="imgs/calice.png" alt="Taça de ouro"></td>
+                    <td>Cálices de ouro</td>
+                    <td>4.500</td>
+                    <td>1</td>
+                    <td>4.500</td>
+                </tr>
+                <tr>
+                    <td><img src="imgs/rum.png" alt="Barril"></td>
+                    <td>Barris de rum</td>
+                    <td>não tem preço</td>
+                    <td>7</td>
+                    <td>-</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <td colspan="4">Total</td>
+                <td>13.690</td>
+            </tfoot>
+       </table>
+        <p>
+            Yarr Harr, marujo! Aqui é o temido Barba-Ruiva e você deve
+            me ajudar a contabilizar os espólios das minhas aventuras!
+        </p>
+    </body>
+</html>
